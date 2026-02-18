@@ -33,17 +33,26 @@ Update this README to include:
 - **How to run the tests locally(Windows Operating System):**
 
   `python -m venv .venv`
+
   `.\.venv\Scripts\Activate`
+
   `pip install -r requirements.txt`
+
   `python -m pytest -v`
+
 - **How  to run the tests locally(Macos/Linux Operation System):**
 
   `python -m venv .venv`
+
   `source .venv/bin/activate`
+
   `pip install -r requirements.txt`
+
   `python -m pytest -v`
 - **How to build and run tests with Docker.**
+
   `docker build -t eskalate-assignment .`
+
   `docker run --rm eskalate-assignment`
 
 ### 4) Find + fix a bug (required)
